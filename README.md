@@ -171,12 +171,6 @@ Contributions, suggestions, and feedback are welcome!
 
 ---
 
-## 📄 License
-
-This project is developed for educational and community purposes.
-
----
-
 <div align="center">
 
 **Made with ❤️ and a passion for food.**
